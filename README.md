@@ -32,22 +32,22 @@ The project was executed in three main steps:
 2.  **Log Analysis:** Logs were reviewed for suspicious activity, including failed login attempts (authentication logs), unusual IP addresses (network logs), and infected files (malware alerts).
 3.  **Alert Identification:** Several potential threats were identified and prioritized:
    **Alert 101:** Failed Login - Multiple failed login attempts (High priority).
-    * [cite_start]**Alert 102:** Malware Detection - Trojan detected in a downloads folder (High priority)[cite: 10].
-    * [cite_start]**Alert 103:** Unusual IP Access - Login from an unusual geolocation (Medium priority)[cite: 10, 11].
-    * [cite_start]**Alert 104:** Port Scanning - Multiple connection attempts to unusual ports (Medium priority)[cite: 11].
-    * [cite_start]**Alert 105:** Privilege Escalation - User attempted admin access without permission (Low priority)[cite: 11].
+   **Alert 102:** Malware Detection - Trojan detected in a downloads folder (High priority).
+   **Alert 103:** Unusual IP Access - Login from an unusual geolocation (Medium priority).
+   **Alert 104:** Port Scanning - Multiple connection attempts to unusual ports (Medium priority).
+   **Alert 105:** Privilege Escalation - User attempted admin access without permission (Low priority).
 
 ---
 
 ## 🚨 Incident Response Summary
 
-[cite_start]Three key incidents were documented and addressed in the final report[cite: 12]:
+Three key incidents were documented and addressed in the final report:
 
 | Incident | Detection Date & Time | Source/Type | Impact | Action Taken | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. Brute-force Login Attempt** | 25-11-2025 09:45 AM | IP: 192.168.1.45 | Potential unauthorized access | Account locked, IP blocked, user notified | [cite_start]**Resolved** [cite: 13] |
-| **2. Malware Detection** | 25-11-2025 11:12 AM | Trojan | Compromised files, data theft risk | File quarantined, antivirus updated, full system scan scheduled | [cite_start]**Resolved** [cite: 13] |
-| **3. Unusual IP Access** | 25-11-2025 02:05 PM | IP: 203.0.113.12 (Russia) | Potential unauthorized access | Verified user activity, enabled MFA, monitored account | [cite_start]**Monitored** [cite: 13] |
+| **1. Brute-force Login Attempt** | 25-11-2025 09:45 AM | IP: 192.168.1.45 | Potential unauthorized access | Account locked, IP blocked, user notified | **Resolved**  |
+| **2. Malware Detection** | 25-11-2025 11:12 AM | Trojan | Compromised files, data theft risk | File quarantined, antivirus updated, full system scan scheduled | **Resolved**  |
+| **3. Unusual IP Access** | 25-11-2025 02:05 PM | IP: 203.0.113.12 (Russia) | Potential unauthorized access | Verified user activity, enabled MFA, monitored account | **Monitored**  |
 
 ---
 
